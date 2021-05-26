@@ -1,1 +1,6 @@
-Welcome to the Manual wiki!
+<details>
+  <summary>Custom Node</summary>
+  <div markdown="1">
+      * [Injection](injection)
+  </div>
+</details>
