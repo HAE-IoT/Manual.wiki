@@ -1,6 +1,6 @@
 <details>
   <summary>Custom Node</summary>
-      * [Injection](injection)
+      [b로 이동합니다](./injection.md)
 
 </details>
 
