@@ -1,6 +1,6 @@
 <details>
   <summary>Custom Node</summary>
   <div markdown="1">
-    Injection
+      Injection
   </div>
 </details>
