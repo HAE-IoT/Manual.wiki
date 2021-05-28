@@ -1,7 +1,5 @@
-<details>
-  <summary>Custom Node</summary>
-      [b로 이동합니다](./injection.md)
+Hyundai-Autoever IoT 플랫폼 소개 및 메뉴얼
 
-</details>
+
 
  * [Injection](injection)      * ddd
