@@ -2,7 +2,7 @@
   <summary>Custom Node</summary>
   <div markdown="1">
 
->- [injection](https://www.ddd.net) 
->- [b](https://www.ddd.net)
+>- [injection](injection) 
+>- [b](injection)
   </div>
 </details>
